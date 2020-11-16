@@ -1,1 +1,3 @@
- f
+This view allows to detail the selected experience. It details the context of the mission and enumerate all task made. Another section is used to list all skills, in [the experience selection page](https://github.com/AlexScotte/CVFlutter/wiki/Experiences-page), only skills marked as "Important" are shown, but here all skills are visible. It is possible to click on the company logo to go on its website.
+
+<img src="https://user-images.githubusercontent.com/53000621/99261161-a0fc0b80-281c-11eb-9436-863a9eac2cbf.jpg" width="40%">
